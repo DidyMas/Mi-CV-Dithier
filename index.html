@@ -40,25 +40,24 @@
 <body>
 
   <!-- ======= Mobile nav toggle button ======= -->
-  <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
+  <button type="button" class="bi bi-list mobile-nav-toggle d-xl-none" data-i18n-aria-label="nav.toggle" aria-expanded="false" aria-controls="navbar">
+    <span class="visually-hidden" data-i18n="nav.toggle">Open navigation</span>
+  </button>
 
   <!-- ======= Header ======= -->
-  <header id="header" class="d-flex flex-column justify-content-center">
-    <div class="lang-switch" aria-label="Language switcher">
+  <header id="header">
+    <div class="lang-switch" role="group" data-i18n-aria-label="nav.languageSwitcher" aria-label="Language switcher">
       <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
       <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
     </div>
     <nav id="navbar" class="navbar nav-menu">
       <ul>
-        <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span data-i18n="nav.home">Home</span></a></li>
-        <li><a href="#executive-profile" class="nav-link scrollto"><i class="bx bx-user"></i> <span data-i18n="nav.profile">Executive Profile</span></a></li>
-        <li><a href="#ai-architecture" class="nav-link scrollto"><i class="bx bx-brain"></i> <span data-i18n="nav.architecture">AI Architecture</span></a></li>
-        <li><a href="#experience" class="nav-link scrollto"><i class="bx bx-briefcase"></i> <span data-i18n="nav.experience">Professional Experience</span></a></li>
-        <li><a href="#technical-expertise" class="nav-link scrollto"><i class="bx bx-cog"></i> <span data-i18n="nav.expertise">Technical Expertise</span></a></li>
-        <li><a href="#ai-platforms" class="nav-link scrollto"><i class="bx bx-layer"></i> <span data-i18n="nav.platforms">AI Platforms</span></a></li>
-        <li><a href="#certifications" class="nav-link scrollto"><i class="bx bx-book-open"></i> <span data-i18n="nav.certs">Certifications</span></a></li>
-        <li><a href="#professional-journey" class="nav-link scrollto"><i class="bx bx-calendar"></i> <span data-i18n="nav.journey">Professional Journey</span></a></li>
-        <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span data-i18n="nav.contact">Contact</span></a></li>
+        <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home" aria-hidden="true"></i> <span data-i18n="nav.home">Home</span></a></li>
+        <li><a href="#executive-profile" class="nav-link scrollto"><i class="bx bx-user" aria-hidden="true"></i> <span data-i18n="nav.profile">Profile</span></a></li>
+        <li><a href="#experience" class="nav-link scrollto"><i class="bx bx-briefcase" aria-hidden="true"></i> <span data-i18n="nav.experience">Experience</span></a></li>
+        <li><a href="#ai-architecture" class="nav-link scrollto"><i class="bx bx-brain" aria-hidden="true"></i> <span data-i18n="nav.pillars">AI Expertise</span></a></li>
+        <li><a href="#certifications" class="nav-link scrollto"><i class="bx bx-book-open" aria-hidden="true"></i> <span data-i18n="nav.certs">Certifications</span></a></li>
+        <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope" aria-hidden="true"></i> <span data-i18n="nav.contact">Contact</span></a></li>
       </ul>
     </nav>
   </header>
@@ -143,7 +142,7 @@
       <div class="container" data-aos="fade-up">
         <div class="section-title">
           <h2 data-i18n="profile.title">Executive Profile</h2>
-          <p data-i18n="profile.intro">Technical leader with 15+ years across software engineering, quality, automation, and performance.</p>
+          <p class="executive-snapshot" data-i18n="profile.snapshot">Executive snapshot: AI delivery leadership backed by 15+ years in quality, automation, and performance engineering.</p>
         </div>
 
         <div class="row g-4 align-items-center">
@@ -191,28 +190,6 @@
       </div>
     </section>
 
-    <!-- ======= Enterprise AI Architecture ======= -->
-    <section id="ai-architecture" class="ai-strategy">
-      <div class="container" data-aos="fade-up">
-        <div class="section-title">
-          <h2 data-i18n="ai.title">Enterprise AI Architecture</h2>
-          <p data-i18n="ai.intro">Designing enterprise AI systems that connect knowledge, models, agents and business processes through trusted architecture, with model evaluation and bias mitigation.</p>
-        </div>
-
-        <div class="row g-4 ai-architecture-grid">
-          <div class="col-md-6 col-xl-4"><div class="ai-card"><h3 data-i18n="ai.rag">RAG Architectures</h3></div></div>
-          <div class="col-md-6 col-xl-4"><div class="ai-card"><h3 data-i18n="ai.orchestration">LLM Orchestration</h3></div></div>
-          <div class="col-md-6 col-xl-4"><div class="ai-card"><h3 data-i18n="ai.agents">Autonomous Agents</h3></div></div>
-          <div class="col-md-6 col-xl-4"><div class="ai-card"><h3 data-i18n="ai.copilot">Copilot Studio Solutions</h3></div></div>
-          <div class="col-md-6 col-xl-4"><div class="ai-card"><h3 data-i18n="ai.documents">Intelligent Document Processing</h3></div></div>
-          <div class="col-md-6 col-xl-4"><div class="ai-card"><h3 data-i18n="ai.quality">AI Quality & Robustness</h3></div></div>
-          <div class="col-md-6 col-xl-4"><div class="ai-card"><h3 data-i18n="ai.automation">Enterprise Automation</h3></div></div>
-          <div class="col-md-6 col-xl-4"><div class="ai-card"><h3 data-i18n="ai.cloud">Cloud AI Platforms</h3></div></div>
-          <div class="col-md-6 col-xl-4"><div class="ai-card"><h3 data-i18n="ai.retrieval">Knowledge Retrieval Systems</h3></div></div>
-        </div>
-      </div>
-    </section>
-
     <!-- ======= Experience Section ======= -->
     <section id="experience" class="experience">
       <div class="container" data-aos="fade-up">
@@ -226,11 +203,15 @@
               <span class="role-tag">Stratis LATAM</span>
               <h3 data-i18n="experience.stratisRole">Technical Lead / Artificial Intelligence Architect</h3>
               <p class="meta" data-i18n="experience.stratisMeta">Jun 2026 — Present</p>
+              <div class="experience-tags">
+                <span class="experience-tag" data-i18n="experience.stratisTag1">RAG & Agentic AI</span>
+                <span class="experience-tag" data-i18n="experience.stratisTag2">Model Evaluation</span>
+              </div>
               <p data-i18n="experience.stratisDesc">Leading enterprise AI architecture and engineering, connecting RAG, agents, AI quality, and intelligent automation.</p>
               <ul>
-                <li data-i18n="experience.stratisPoint1">Designing RAG architectures, LLM orchestration, and autonomous agents.</li>
-                <li data-i18n="experience.stratisPoint2">Integrating Copilot Studio and automation into enterprise processes.</li>
-                <li data-i18n="experience.stratisPoint3">Applying model evaluation and AI quality practices.</li>
+                <li data-i18n="experience.stratisPoint1">Integrate RAG, LLMs, and autonomous agents into enterprise cloud workflows.</li>
+                <li data-i18n="experience.stratisPoint2">Establish model evaluation and AI Quality practices to improve robustness.</li>
+                <li data-i18n="experience.stratisPoint3">Lead secure, scalable AI delivery aligned with business operations.</li>
               </ul>
             </article>
           </div>
@@ -239,10 +220,14 @@
               <span class="role-tag">Wizeline · Grupo Salinas</span>
               <h3 data-i18n="experience.wizelineRole">Performance Lead FQA L3</h3>
               <p class="meta" data-i18n="experience.wizelineMeta">Jul 2025 — Apr 2026</p>
-              <p data-i18n="experience.wizelineDesc">Led performance testing and quality initiatives for Grupo Salinas digital products.</p>
+              <div class="experience-tags">
+                <span class="experience-tag" data-i18n="experience.wizelineTag1">Digital Banking</span>
+                <span class="experience-tag" data-i18n="experience.wizelineTag2">Performance & E2E</span>
+              </div>
+              <p data-i18n="experience.wizelineDesc">Led quality and performance strategy for Banco Azteca, Baz, and Shopinbaz transaction platforms.</p>
               <ul>
-                <li data-i18n="experience.wizelinePoint1">Led performance and quality work for high-demand digital services.</li>
-                <li data-i18n="experience.wizelinePoint2">Supported test planning and release readiness.</li>
+                <li data-i18n="experience.wizelinePoint1">Directed load, stress, and stability testing for high-volume financial services.</li>
+                <li data-i18n="experience.wizelinePoint2">Led E2E validation for payroll and insurance flows; integrated regression into releases.</li>
               </ul>
             </article>
           </div>
@@ -251,10 +236,14 @@
               <span class="role-tag">WHTE Labs</span>
               <h3 data-i18n="experience.whteRole">Technical Quality Assurance Lead</h3>
               <p class="meta" data-i18n="experience.whteMeta">Dec 2023 — Jul 2025</p>
-              <p data-i18n="experience.whteDesc">Led software quality and testing initiatives for enterprise projects.</p>
+              <div class="experience-tags">
+                <span class="experience-tag" data-i18n="experience.whteTag1">SOX · GDPR · ISO</span>
+                <span class="experience-tag" data-i18n="experience.whteTag2">Tosca · Selenium · JMeter</span>
+              </div>
+              <p data-i18n="experience.whteDesc">Led quality and data-integrity work for financial and technology programs under regulatory controls.</p>
               <ul>
-                <li data-i18n="experience.whtePoint1">Defined and coordinated quality activities across delivery teams.</li>
-                <li data-i18n="experience.whtePoint2">Strengthened test automation and release validation.</li>
+                <li data-i18n="experience.whtePoint1">Aligned QA practices with SOX, GDPR, and ISO requirements.</li>
+                <li data-i18n="experience.whtePoint2">Directed automation and performance testing across QA, development, and business teams.</li>
               </ul>
             </article>
           </div>
@@ -263,10 +252,15 @@
               <span class="role-tag">Ventus</span>
               <h3 data-i18n="experience.ventusRole">Senior Software Test Engineer</h3>
               <p class="meta" data-i18n="experience.ventusMeta">Jan 2024 — Jun 2024</p>
-              <p data-i18n="experience.ventusDesc">Performed software testing to support product quality and release readiness.</p>
+              <div class="experience-tags">
+                <span class="experience-tag" data-i18n="experience.ventusTag1">SQL Server</span>
+                <span class="experience-tag" data-i18n="experience.ventusTag2">CI/CD · Enterprise Testing</span>
+                <span class="experience-tag concurrent-tag" data-i18n="experience.concurrent">Concurrent role</span>
+              </div>
+              <p data-i18n="experience.ventusDesc">Supported enterprise release readiness through functional, data, and pipeline validation.</p>
               <ul>
-                <li data-i18n="experience.ventusPoint1">Executed and documented software tests.</li>
-                <li data-i18n="experience.ventusPoint2">Reported findings to support issue resolution.</li>
+                <li data-i18n="experience.ventusPoint1">Used SQL Server queries and stored procedures to verify transactional data.</li>
+                <li data-i18n="experience.ventusPoint2">Contributed automated checks to continuous integration and delivery pipelines.</li>
               </ul>
             </article>
           </div>
@@ -275,11 +269,15 @@
               <span class="role-tag">Precision</span>
               <h3 data-i18n="experience.precisionRole">Technical Test Lead</h3>
               <p class="meta" data-i18n="experience.precisionMeta">Dec 2020 — Nov 2023</p>
-              <p data-i18n="experience.precisionDesc">Directed testing delivery for digital transformation, mobile platforms, distributed systems, and cloud migration.</p>
+              <div class="experience-tags">
+                <span class="experience-tag" data-i18n="experience.precisionTag1">AWS Migration</span>
+                <span class="experience-tag" data-i18n="experience.precisionTag2">iOS · Android · Microservices</span>
+              </div>
+              <p data-i18n="experience.precisionDesc">Led quality strategy for large-scale AWS migration and native mobile delivery.</p>
               <ul>
-                <li data-i18n="experience.precisionPoint1">Led mobile and web platform validation.</li>
-                <li data-i18n="experience.precisionPoint2">Supported AWS migration continuity and service readiness.</li>
-                <li data-i18n="experience.precisionPoint3">Managed test governance and release decisions.</li>
+                <li data-i18n="experience.precisionPoint1">Supported migration of 330+ microservices while protecting service continuity.</li>
+                <li data-i18n="experience.precisionPoint2">Defined cross-platform test standards for iOS and Android applications.</li>
+                <li data-i18n="experience.precisionPoint3">Used quality dashboards and risk controls to support release decisions.</li>
               </ul>
             </article>
           </div>
@@ -288,10 +286,15 @@
               <span class="role-tag">Xideral</span>
               <h3 data-i18n="experience.xideralRole">Automation & Performance Specialist</h3>
               <p class="meta" data-i18n="experience.xideralMeta">Jul 2023 — Feb 2024</p>
-              <p data-i18n="experience.xideralDesc">Applied test automation and performance engineering to software delivery.</p>
+              <div class="experience-tags">
+                <span class="experience-tag" data-i18n="experience.xideralTag1">Banking Performance</span>
+                <span class="experience-tag" data-i18n="experience.xideralTag2">Automation · APIs · SQL</span>
+                <span class="experience-tag concurrent-tag" data-i18n="experience.concurrent">Concurrent role</span>
+              </div>
+              <p data-i18n="experience.xideralDesc">Improved validation of high-concurrency financial services and critical business flows.</p>
               <ul>
-                <li data-i18n="experience.xideralPoint1">Developed and executed automated tests.</li>
-                <li data-i18n="experience.xideralPoint2">Supported performance validation and quality reporting.</li>
+                <li data-i18n="experience.xideralPoint1">Designed load, stress, and capacity tests for banking transaction peaks.</li>
+                <li data-i18n="experience.xideralPoint2">Automated payroll and insurance flows and traced bottlenecks across APIs, logs, and databases.</li>
               </ul>
             </article>
           </div>
@@ -300,10 +303,14 @@
               <span class="role-tag">Paxia</span>
               <h3 data-i18n="experience.paxiaRole">Technical QA Lead / Automation Engineer / .NET Developer</h3>
               <p class="meta" data-i18n="experience.paxiaMeta">Nov 2008 — Nov 2020</p>
-              <p data-i18n="experience.paxiaDesc">Built a foundation across technical QA leadership, automation engineering, and .NET development.</p>
+              <div class="experience-tags">
+                <span class="experience-tag" data-i18n="experience.paxiaTag1">Selenium · C# · Power BI</span>
+                <span class="experience-tag" data-i18n="experience.paxiaTag2">ASP.NET MVC · SQL Server</span>
+              </div>
+              <p data-i18n="experience.paxiaDesc">Combined QA leadership, automation, and full-stack .NET delivery over a 12-year tenure.</p>
               <ul>
-                <li data-i18n="experience.paxiaPoint1">Led software quality and test activities.</li>
-                <li data-i18n="experience.paxiaPoint2">Developed automation and .NET solutions.</li>
+                <li data-i18n="experience.paxiaPoint1">Built Selenium and C# automation, data-extraction bots, and executive Power BI dashboards.</li>
+                <li data-i18n="experience.paxiaPoint2">Delivered internal web applications and SQL Server solutions across business teams.</li>
               </ul>
             </article>
           </div>
@@ -311,126 +318,62 @@
       </div>
     </section>
 
-    <!-- ======= Capabilities Section ======= -->
-    <section id="technical-expertise" class="capabilities section-bg">
+    <!-- ======= AI Expertise Pillars ======= -->
+    <section id="ai-architecture" class="ai-pillars section-bg">
       <div class="container" data-aos="fade-up">
         <div class="section-title">
-          <h2 data-i18n="capabilities.title">Technical Expertise</h2>
+          <h2 data-i18n="pillars.title">AI Expertise</h2>
+          <p data-i18n="pillars.intro">Four practical pillars spanning enterprise AI delivery, automation, cloud operations, and quality.</p>
         </div>
 
         <div class="row g-4">
-          <div class="col-md-6 col-lg-4">
-            <div class="capability-card">
-              <h3 data-i18n="capabilities.aiTitle">Artificial Intelligence</h3>
-              <ul>
-                <li data-i18n="capabilities.aiItem1">RAG & LLMs</li>
-                <li data-i18n="capabilities.aiItem2">AI Agents & Prompt Engineering</li>
-                <li data-i18n="capabilities.aiItem3">AI Quality & Model Evaluation</li>
+          <div class="col-md-6">
+            <article class="pillar-card h-100">
+              <h3 data-i18n="pillars.agenticTitle">Agentic & RAG Systems</h3>
+              <ul class="pillar-points">
+                <li data-i18n="pillars.agenticPoint1">Design retrieval workflows and LLM orchestration for enterprise knowledge.</li>
+                <li data-i18n="pillars.agenticPoint2">Build autonomous agents with governed tools and context.</li>
               </ul>
-            </div>
+              <div class="technology-tags">
+                <span>RAG</span><span>LangChain</span><span>MCP</span><span>Python</span>
+              </div>
+            </article>
           </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="capability-card">
-              <h3 data-i18n="capabilities.cloudTitle">Cloud & Platforms</h3>
-              <ul>
-                <li data-i18n="capabilities.cloudItem1">Google Cloud Platform & AWS</li>
-                <li data-i18n="capabilities.cloudItem2">Distributed Systems & Microservices</li>
-                <li data-i18n="capabilities.cloudItem3">Enterprise Cloud Architecture</li>
+          <div class="col-md-6">
+            <article class="pillar-card h-100">
+              <h3 data-i18n="pillars.automationTitle">Copilot & Enterprise Automation</h3>
+              <ul class="pillar-points">
+                <li data-i18n="pillars.automationPoint1">Connect Copilot capabilities to existing business processes.</li>
+                <li data-i18n="pillars.automationPoint2">Automate repeatable workflows with governance and measurable outcomes.</li>
               </ul>
-            </div>
+              <div class="technology-tags">
+                <span>Copilot Studio</span><span>Power Platform</span><span>Power Automate</span>
+              </div>
+            </article>
           </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="capability-card">
-              <h3 data-i18n="capabilities.testingTitle">QA & Performance</h3>
-              <ul>
-                <li data-i18n="capabilities.testingItem1">QA leadership & test strategy</li>
-                <li data-i18n="capabilities.testingItem2">Performance engineering</li>
-                <li data-i18n="capabilities.testingItem3">Release quality & validation</li>
+          <div class="col-md-6">
+            <article class="pillar-card h-100">
+              <h3 data-i18n="pillars.cloudTitle">Cloud & MLOps</h3>
+              <ul class="pillar-points">
+                <li data-i18n="pillars.cloudPoint1">Deploy and operate AI services across cloud environments.</li>
+                <li data-i18n="pillars.cloudPoint2">Integrate model delivery with CI/CD, observability, and scaling.</li>
               </ul>
-            </div>
+              <div class="technology-tags">
+                <span>GCP</span><span>AWS</span><span>Vertex AI</span><span>MLOps</span>
+              </div>
+            </article>
           </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="capability-card">
-              <h3 data-i18n="capabilities.developmentTitle">Development & Data</h3>
-              <ul>
-                <li data-i18n="capabilities.developmentItem1">.NET development</li>
-                <li data-i18n="capabilities.developmentItem2">Automation engineering</li>
-                <li data-i18n="capabilities.developmentItem3">Cloud and data systems</li>
+          <div class="col-md-6">
+            <article class="pillar-card h-100">
+              <h3 data-i18n="pillars.qualityTitle">AI Quality, Evaluation & Performance</h3>
+              <ul class="pillar-points">
+                <li data-i18n="pillars.qualityPoint1">Evaluate model quality, robustness, and responsible AI controls.</li>
+                <li data-i18n="pillars.qualityPoint2">Validate reliability and response times under production-scale load.</li>
               </ul>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="capability-card">
-              <h3 data-i18n="capabilities.automationTitle">Automation</h3>
-              <ul>
-                <li data-i18n="capabilities.automationItem1">Intelligent Automation</li>
-                <li data-i18n="capabilities.automationItem2">Enterprise Workflows</li>
-                <li data-i18n="capabilities.automationItem3">Process Optimization</li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="capability-card">
-              <h3 data-i18n="capabilities.leadershipTitle">Engineering Leadership</h3>
-              <ul>
-                <li data-i18n="capabilities.leadershipItem1">Team Leadership & Delivery Management</li>
-                <li data-i18n="capabilities.leadershipItem2">Architecture Design</li>
-                <li data-i18n="capabilities.leadershipItem3">Technical Strategy</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======= AI Platforms & Innovation ======= -->
-    <section id="ai-platforms" class="ai-platforms section-bg">
-      <div class="container" data-aos="fade-up">
-        <div class="section-title">
-          <h2 data-i18n="aiPlatforms.title">AI Platforms & Innovation</h2>
-          <p data-i18n="aiPlatforms.intro">Enterprise AI ecosystems designed to unlock automation, insight, and decision velocity.</p>
-        </div>
-
-        <div class="row g-4">
-          <div class="col-md-6 col-xl-3">
-            <div class="platform-card">
-              <h3 data-i18n="aiPlatforms.card1Title">AI Engineering & Agentic Systems</h3>
-              <ul>
-                <li data-i18n="aiPlatforms.card1Item1">Architecture Design</li>
-                <li data-i18n="aiPlatforms.card1Item2">Agentic Systems & Multi-Agent Solutions</li>
-                <li data-i18n="aiPlatforms.card1Item3">Responsible AI & Governance</li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-md-6 col-xl-3">
-            <div class="platform-card">
-              <h3 data-i18n="aiPlatforms.card2Title">Copilot Ecosystem & Enterprise Automation</h3>
-              <ul>
-                <li data-i18n="aiPlatforms.card2Item1">Copilot Studio</li>
-                <li data-i18n="aiPlatforms.card2Item2">Microsoft AI Stack & Power Platform</li>
-                <li data-i18n="aiPlatforms.card2Item3">Knowledge Orchestration</li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-md-6 col-xl-3">
-            <div class="platform-card">
-              <h3 data-i18n="aiPlatforms.card3Title">Generative AI & Data Foundations</h3>
-              <ul>
-                <li data-i18n="aiPlatforms.card3Item1">RAG Architectures</li>
-                <li data-i18n="aiPlatforms.card3Item2">Prompt Engineering & Context Management</li>
-                <li data-i18n="aiPlatforms.card3Item3">Vector Databases & Semantic Search</li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-md-6 col-xl-3">
-            <div class="platform-card">
-              <h3 data-i18n="aiPlatforms.card4Title">Cloud AI & Operations</h3>
-              <ul>
-                <li data-i18n="aiPlatforms.card4Item1">Google Cloud Platform (GCP)</li>
-                <li data-i18n="aiPlatforms.card4Item2">Vertex AI & Model Deployment</li>
-                <li data-i18n="aiPlatforms.card4Item3">AI Pipelines & MLOps</li>
-              </ul>
-            </div>
+              <div class="technology-tags">
+                <span>AI Quality</span><span>Playwright</span><span>JMeter</span><span>Selenium</span>
+              </div>
+            </article>
           </div>
         </div>
       </div>
@@ -444,61 +387,34 @@
         </div>
 
         <div class="row g-4">
-          <div class="col-lg-8">
-            <div class="cert-group">
-              <h3 data-i18n="certifications.detailsTitle">Full CV details</h3>
-              <p data-i18n="certifications.details">The updated PDF includes the complete certifications, education, and language information.</p>
-              <a href="https://www.linkedin.com/in/dithier-macias-43b8b26a/details/certifications/" class="btn hero-cta secondary" target="_blank" rel="noopener noreferrer" data-i18n="certifications.linkedin">View certifications on LinkedIn</a>
-              <a href="assets/img/CV_Dithier_Macias_2027.pdf" class="btn hero-cta secondary" download data-i18n="certifications.download">Download the updated CV (PDF)</a>
-            </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="credential-card h-100">
+              <span class="credential-provider">Google · 2026</span>
+              <h3 data-i18n="certifications.credential1">MLOps for Generative AI & Agent Evaluation</h3>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="credential-card h-100">
+              <span class="credential-provider">Google · 2026</span>
+              <h3 data-i18n="certifications.credential2">Enterprise Agents & Agent Fundamentals</h3>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="credential-card h-100">
+              <span class="credential-provider">Google · 2026</span>
+              <h3 data-i18n="certifications.credential3">Model Armor & Responsible AI</h3>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="credential-card h-100">
+              <span class="credential-provider">Claude Academy · 2026</span>
+              <h3 data-i18n="certifications.credential4">Model Context Protocol & Claude Code</h3>
+            </article>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- ======= Professional Journey ======= -->
-    <section id="professional-journey" class="timeline section-bg">
-      <div class="container" data-aos="fade-up">
-        <div class="section-title">
-          <h2 data-i18n="timeline.title">Professional Journey</h2>
-        </div>
-
-        <div class="timeline-list">
-          <article class="timeline-item">
-            <span class="timeline-year">2026</span>
-            <div>
-              <h3 data-i18n="timeline.role1">Artificial Intelligence Architect · Stratis LATAM</h3>
-              <p data-i18n="timeline.desc1">Leading enterprise AI architecture, autonomous agent, RAG, and intelligent automation initiatives.</p>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <span class="timeline-year">2025</span>
-            <div>
-              <h3 data-i18n="timeline.role2">Performance Lead FQA L3 · Wizeline</h3>
-              <p data-i18n="timeline.desc2">Led performance testing and quality initiatives for Grupo Salinas digital products.</p>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <span class="timeline-year">2023</span>
-            <div>
-              <h3 data-i18n="timeline.role3">Technical Quality Assurance Lead · WHTE Labs</h3>
-              <p data-i18n="timeline.desc3">Led software quality and testing initiatives for enterprise projects.</p>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <span class="timeline-year">2020</span>
-            <div>
-              <h3 data-i18n="timeline.role4">Technical Test Lead · Precision</h3>
-              <p data-i18n="timeline.desc4">Led testing delivery across mobile platforms, distributed systems, and cloud migration.</p>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <span class="timeline-year">2008</span>
-            <div>
-              <h3 data-i18n="timeline.role5">Technical QA Lead · Paxia</h3>
-              <p data-i18n="timeline.desc5">Built a foundation in quality assurance, test automation, and .NET development.</p>
-            </div>
-          </article>
+        <div class="certification-actions">
+          <a href="https://www.linkedin.com/in/dithier-macias-43b8b26a/details/certifications/" class="btn hero-cta secondary" target="_blank" rel="noopener noreferrer" data-i18n="certifications.linkedin">View certifications on LinkedIn</a>
+          <a href="assets/img/CV_Dithier_Macias_2027.pdf" class="btn hero-cta primary" download data-i18n="certifications.download">Download the updated CV (PDF)</a>
         </div>
       </div>
     </section>
@@ -551,7 +467,7 @@
               </div>
               <div class="my-3">
                 <div class="loading" data-i18n="contact.loading">Loading</div>
-                <div class="error-message"></div>
+                <div class="error-message" data-i18n="contact.errorMessage" role="alert" aria-live="assertive">Unable to send your message. Please try again later.</div>
                 <div class="sent-message" data-i18n="contact.sentMessage">Your message has been sent. Thank you!</div>
               </div>
               <div class="text-center"><button type="submit" data-i18n="contact.submit">Send Message</button></div>
@@ -567,7 +483,7 @@
   <footer id="footer">
     <div class="container">
         <h3>Dithier Macías</h3>
-        <p>¡Gracias por visitar mi página!</p>
+        <p data-i18n="footer.thanks">Thank you for visiting my portfolio.</p>
       <div class="social-links">
         <a href="https://github.com/DidyMas" class="google-plus" aria-label="GitHub"><i class="bx bxl-github"></i></a>
         <a href="https://www.linkedin.com/in/dithier-macias-43b8b26a" class="linkedin" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
@@ -580,7 +496,7 @@
         <!-- You can delete the links only if you purchased the pro version. -->
         <!-- Licensing information: [license-url] -->
         <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/free-html-bootstrap-template-my-resume/ -->
-        Designed by <a class="text-light" href="#">Dithier Macías</a>
+        <span data-i18n="footer.credit">Portfolio by</span> <a class="text-light" href="#hero" data-i18n="footer.name">Dithier Macías</a>
       </div>
     </div>
   </footer><!-- End Footer -->
@@ -645,10 +561,10 @@
       };
 
       Object.assign(translations.en, {
-        nav: { home: 'Home', profile: 'Executive Profile', architecture: 'AI Architecture', experience: 'Professional Experience', expertise: 'Technical Expertise', platforms: 'AI Platforms', certs: 'Certifications', journey: 'Professional Journey', contact: 'Contact' },
+        nav: { home: 'Home', profile: 'Profile', experience: 'Experience', pillars: 'AI Expertise', certs: 'Certifications', contact: 'Contact', toggle: 'Toggle navigation', languageSwitcher: 'Choose language' },
         hero: {
           name: 'DITHIER MACIAS',
-          title: 'Technical Lead · AI Architect · QA Performance Lead',
+          title: 'Technical Lead · AI Solutions Architect · QA Performance Lead',
           tagline: 'Technical leadership across artificial intelligence, software quality, test automation, and performance engineering.',
           bio: 'More than 15 years of experience spanning .NET development, QA leadership, automation, performance testing, and enterprise AI architecture.',
           ctaPrimary: 'View experience',
@@ -657,7 +573,7 @@
         },
         profile: {
           title: 'Executive Profile',
-          intro: 'Technical leader with 15+ years across software engineering, quality, automation, and performance.',
+          snapshot: 'AI delivery leadership backed by 15+ years in quality, automation, and performance engineering.',
           metricLabel: 'Years across engineering, automation and architecture',
           summaryTitle: 'AI leadership focus',
           capability1: 'Enterprise AI architecture',
@@ -684,121 +600,107 @@
           title: 'Professional Experience',
           stratisRole: 'Technical Lead / Artificial Intelligence Architect',
           stratisMeta: 'Jun 2026 — Present',
-          stratisDesc: 'Leading enterprise AI architecture and engineering, connecting RAG, agents, AI quality, and intelligent automation.',
-          stratisPoint1: 'Designing RAG architectures, LLM orchestration, and autonomous agents.',
-          stratisPoint2: 'Integrating Copilot Studio and automation into enterprise processes.',
-          stratisPoint3: 'Applying model evaluation and AI quality practices.',
+          stratisTag1: 'RAG & Agentic AI',
+          stratisTag2: 'Model Evaluation',
+          stratisDesc: 'Leading secure enterprise AI delivery across model, agent, and cloud workflows.',
+          stratisPoint1: 'Integrate RAG, LLMs, and autonomous agents into enterprise cloud workflows.',
+          stratisPoint2: 'Establish model evaluation and AI Quality practices to improve robustness.',
+          stratisPoint3: 'Lead secure, scalable AI delivery aligned with business operations.',
           wizelineRole: 'Performance Lead FQA L3',
           wizelineMeta: 'Jul 2025 — Apr 2026',
-          wizelineDesc: 'Led performance testing and quality initiatives for Grupo Salinas digital products.',
-          wizelinePoint1: 'Led performance and quality work for high-demand digital services.',
-          wizelinePoint2: 'Supported test planning and release readiness.',
+          wizelineTag1: 'Digital Banking',
+          wizelineTag2: 'Performance & E2E',
+          wizelineDesc: 'Led quality and performance strategy for Banco Azteca, Baz, and Shopinbaz transaction platforms.',
+          wizelinePoint1: 'Directed load, stress, and stability testing for high-volume financial services.',
+          wizelinePoint2: 'Led E2E validation for payroll and insurance flows; integrated regression into releases.',
           whteRole: 'Technical Quality Assurance Lead',
           whteMeta: 'Dec 2023 — Jul 2025',
-          whteDesc: 'Led software quality and testing initiatives for enterprise projects.',
-          whtePoint1: 'Defined and coordinated quality activities across delivery teams.',
-          whtePoint2: 'Strengthened test automation and release validation.',
+          whteTag1: 'SOX · GDPR · ISO',
+          whteTag2: 'Tosca · Selenium · JMeter',
+          whteDesc: 'Led quality and data-integrity work for financial and technology programs under regulatory controls.',
+          whtePoint1: 'Aligned QA practices with SOX, GDPR, and ISO requirements.',
+          whtePoint2: 'Directed automation and performance testing across QA, development, and business teams.',
           ventusRole: 'Senior Software Test Engineer',
           ventusMeta: 'Jan 2024 — Jun 2024',
-          ventusDesc: 'Performed software testing to support product quality and release readiness.',
-          ventusPoint1: 'Executed and documented software tests.',
-          ventusPoint2: 'Reported findings to support issue resolution.',
+          ventusTag1: 'SQL Server',
+          ventusTag2: 'CI/CD · Enterprise Testing',
+          concurrent: 'Concurrent role',
+          ventusDesc: 'Supported enterprise release readiness through functional, data, and pipeline validation.',
+          ventusPoint1: 'Used SQL Server queries and stored procedures to verify transactional data.',
+          ventusPoint2: 'Contributed automated checks to continuous integration and delivery pipelines.',
           precisionRole: 'Technical Test Lead',
           precisionMeta: 'Dec 2020 — Nov 2023',
-          precisionDesc: 'Directed testing delivery for digital transformation, mobile platforms, distributed systems, and cloud migration.',
-          precisionPoint1: 'Led mobile and web platform validation.',
-          precisionPoint2: 'Supported AWS migration continuity and service readiness.',
-          precisionPoint3: 'Managed test governance and release decisions.',
+          precisionTag1: 'AWS Migration',
+          precisionTag2: 'iOS · Android · Microservices',
+          precisionDesc: 'Led quality strategy for large-scale AWS migration and native mobile delivery.',
+          precisionPoint1: 'Supported migration of 330+ microservices while protecting service continuity.',
+          precisionPoint2: 'Defined cross-platform test standards for iOS and Android applications.',
+          precisionPoint3: 'Used quality dashboards and risk controls to support release decisions.',
           xideralRole: 'Automation & Performance Specialist',
           xideralMeta: 'Jul 2023 — Feb 2024',
-          xideralDesc: 'Applied test automation and performance engineering to software delivery.',
-          xideralPoint1: 'Developed and executed automated tests.',
-          xideralPoint2: 'Supported performance validation and quality reporting.',
+          xideralTag1: 'Banking Performance',
+          xideralTag2: 'Automation · APIs · SQL',
+          xideralDesc: 'Improved validation of high-concurrency financial services and critical business flows.',
+          xideralPoint1: 'Designed load, stress, and capacity tests for banking transaction peaks.',
+          xideralPoint2: 'Automated payroll and insurance flows and traced bottlenecks across APIs, logs, and databases.',
           paxiaRole: 'Technical QA Lead / Automation Engineer / .NET Developer',
           paxiaMeta: 'Nov 2008 — Nov 2020',
-          paxiaDesc: 'Built a foundation across technical QA leadership, automation engineering, and .NET development.',
-          paxiaPoint1: 'Led software quality and test activities.',
-          paxiaPoint2: 'Developed automation and .NET solutions.'
+          paxiaTag1: 'Selenium · C# · Power BI',
+          paxiaTag2: 'ASP.NET MVC · SQL Server',
+          paxiaDesc: 'Combined QA leadership, automation, and full-stack .NET delivery over a 12-year tenure.',
+          paxiaPoint1: 'Built Selenium and C# automation, data-extraction bots, and executive Power BI dashboards.',
+          paxiaPoint2: 'Delivered internal web applications and SQL Server solutions across business teams.'
         },
-        capabilities: {
-          title: 'Technical Expertise',
-          aiTitle: 'Artificial Intelligence',
-          aiItem1: 'RAG & LLMs',
-          aiItem2: 'AI Agents & Prompt Engineering',
-          aiItem3: 'AI Quality & Model Evaluation',
-          cloudTitle: 'Cloud & Platforms',
-          cloudItem1: 'Google Cloud Platform & AWS',
-          cloudItem2: 'Distributed Systems & Microservices',
-          cloudItem3: 'Enterprise Cloud Architecture',
-          automationTitle: 'Automation',
-          automationItem1: 'Test automation frameworks',
-          automationItem2: 'Enterprise workflows',
-          automationItem3: 'Process optimization',
-          testingTitle: 'QA & Performance',
-          testingItem1: 'QA leadership & test strategy',
-          testingItem2: 'Performance engineering',
-          testingItem3: 'Release quality & validation',
-          developmentTitle: 'Development & Data',
-          developmentItem1: '.NET development',
-          developmentItem2: 'Automation engineering',
-          developmentItem3: 'Cloud and data systems',
-          leadershipTitle: 'Engineering Leadership',
-          leadershipItem1: 'Team Leadership & Delivery Management',
-          leadershipItem2: 'Architecture Design',
-          leadershipItem3: 'Technical Strategy'
+        pillars: {
+          title: 'AI Expertise',
+          intro: 'Four practical pillars spanning enterprise AI delivery, automation, cloud operations, and quality.',
+          agenticTitle: 'Agentic & RAG Systems',
+          agenticPoint1: 'Design retrieval workflows and LLM orchestration for enterprise knowledge.',
+          agenticPoint2: 'Build autonomous agents with governed tools and context.',
+          automationTitle: 'Copilot & Enterprise Automation',
+          automationPoint1: 'Connect Copilot capabilities to existing business processes.',
+          automationPoint2: 'Automate repeatable workflows with governance and measurable outcomes.',
+          cloudTitle: 'Cloud & MLOps',
+          cloudPoint1: 'Deploy and operate AI services across cloud environments.',
+          cloudPoint2: 'Integrate model delivery with CI/CD, observability, and scaling.',
+          qualityTitle: 'AI Quality, Evaluation & Performance',
+          qualityPoint1: 'Evaluate model quality, robustness, and responsible AI controls.',
+          qualityPoint2: 'Validate reliability and response times under production-scale load.'
         },
-        ai: {
-          title: 'Enterprise AI Architecture',
-          intro: 'Designing enterprise AI systems that connect knowledge, models, agents and business processes through trusted architecture, with model evaluation and bias mitigation.',
-          rag: 'RAG Architectures',
-          orchestration: 'LLM Orchestration',
-          agents: 'Autonomous Agents',
-          copilot: 'Copilot Studio Solutions',
-          documents: 'Intelligent Document Processing',
-          quality: 'AI Quality & Robustness',
-          automation: 'Enterprise Automation',
-          cloud: 'Cloud AI Platforms',
-          retrieval: 'Knowledge Retrieval Systems'
+        certifications: {
+          title: 'Certifications & Education',
+          credential1: 'MLOps for Generative AI & Agent Evaluation',
+          credential2: 'Enterprise Agents & Agent Fundamentals',
+          credential3: 'Model Armor & Responsible AI',
+          credential4: 'Model Context Protocol & Claude Code',
+          download: 'Download the updated CV (PDF)',
+          linkedin: 'View certifications on LinkedIn'
         },
-        aiPlatforms: {
-          title: 'AI Platforms & Innovation',
-          intro: 'Enterprise platforms that connect AI models, data, cloud infrastructure, and intelligent workflows.',
-          card1Title: 'AI Engineering & Agentic Systems',
-          card1Item1: 'Enterprise Architecture Design',
-          card1Item2: 'Autonomous Agents & Multi-Agent Solutions',
-          card1Item3: 'Responsible AI & Governance',
-          card2Title: 'Copilot Ecosystem & Enterprise Automation',
-          card2Item1: 'Microsoft Copilot Studio',
-          card2Item2: 'Microsoft AI Stack & Power Platform',
-          card2Item3: 'Knowledge Orchestration',
-          card3Title: 'Generative AI & Data Foundations',
-          card3Item1: 'RAG Architectures',
-          card3Item2: 'Prompt Engineering & Context Management',
-          card3Item3: 'Vector Databases & Semantic Search',
-          card4Title: 'Cloud AI & Operations',
-          card4Item1: 'Google Cloud Platform (GCP)',
-          card4Item2: 'Vertex AI & Model Deployment',
-          card4Item3: 'AI Pipelines & MLOps'
+        footer: {
+          thanks: 'Thank you for visiting my portfolio.',
+          copyright: '© 2026 Dithier Macías. All rights reserved.',
+          credit: 'Portfolio by',
+          name: 'Dithier Macías'
         },
-        certifications: { title: 'Certifications & Education', detailsTitle: 'Full CV details', details: 'The updated PDF includes the complete certifications, education, and language information.', download: 'Download the updated CV (PDF)', linkedin: 'View certifications on LinkedIn' },
-        footer: { copyright: '© 2026 Dithier Macías. All rights reserved.' },
-        timeline: {
-          title: 'Professional Journey',
-          role1: 'Artificial Intelligence Architect · Stratis LATAM',
-          desc1: 'Leading technical work across enterprise AI architecture and engineering.',
-          role2: 'Performance Lead FQA L3 · Wizeline',
-          desc2: 'Led performance testing and quality initiatives for Grupo Salinas digital products.',
-          role3: 'Technical Quality Assurance Lead · WHTE Labs',
-          desc3: 'Led software quality and testing initiatives for enterprise projects.',
-          role4: 'Technical Test Lead · Precision',
-          desc4: 'Led testing delivery across mobile platforms, distributed systems, and cloud migration.',
-          role5: 'Technical QA Lead · Paxia',
-          desc5: 'Built a foundation in quality assurance, test automation, and .NET development.'
+        contact: {
+          title: 'Contact',
+          locationLabel: 'Location',
+          locationValue: 'Mexico',
+          emailLabel: 'Email',
+          phoneLabel: 'Phone',
+          namePlaceholder: 'Your name',
+          emailPlaceholder: 'Your email',
+          subjectPlaceholder: 'Subject',
+          messagePlaceholder: 'Message',
+          loading: 'Sending your message...',
+          errorMessage: 'Unable to send your message. Please try again later.',
+          sentMessage: 'Your message has been sent. Thank you!',
+          submit: 'Send Message'
         }
       });
 
       Object.assign(translations.es, {
-        nav: { home: 'Inicio', profile: 'Perfil Ejecutivo', architecture: 'Arquitectura de IA', experience: 'Experiencia Profesional', expertise: 'Experiencia Técnica', platforms: 'Plataformas de IA', certs: 'Certificaciones', journey: 'Trayectoria Profesional', contact: 'Contacto' },
+        nav: { home: 'Inicio', profile: 'Perfil', experience: 'Experiencia', pillars: 'Experiencia en IA', certs: 'Certificaciones', contact: 'Contacto', toggle: 'Alternar navegación', languageSwitcher: 'Seleccionar idioma' },
         hero: {
           name: 'DITHIER MACIAS',
           title: 'Líder Técnico · Arquitecto de IA · QA Performance Lead',
@@ -810,7 +712,7 @@
         },
         profile: {
           title: 'Perfil Ejecutivo',
-          intro: 'Líder técnico con más de 15 años en ingeniería de software, calidad, automatización y rendimiento.',
+          snapshot: 'Liderazgo en soluciones de IA respaldado por más de 15 años en calidad, automatización e ingeniería de rendimiento.',
           metricLabel: 'Años en ingeniería, automatización y arquitectura',
           summaryTitle: 'Enfoque de liderazgo en IA',
           capability1: 'Arquitectura empresarial de IA',
@@ -837,116 +739,102 @@
           title: 'Experiencia Profesional',
           stratisRole: 'Líder Técnico / Arquitecto de Inteligencia Artificial',
           stratisMeta: 'Jun 2026 — Presente',
-          stratisDesc: 'Lidero arquitectura e ingeniería de IA empresarial, conectando RAG, agentes, calidad de IA y automatización inteligente.',
-          stratisPoint1: 'Diseño de arquitecturas RAG, orquestación LLM y agentes autónomos.',
-          stratisPoint2: 'Integración de Copilot Studio y automatización en procesos empresariales.',
-          stratisPoint3: 'Aplicación de evaluación de modelos y prácticas de calidad de IA.',
+          stratisTag1: 'RAG e IA agéntica',
+          stratisTag2: 'Evaluación de modelos',
+          stratisDesc: 'Lidero entregas seguras de IA empresarial en flujos de modelos, agentes y nube.',
+          stratisPoint1: 'Integro RAG, LLM y agentes autónomos en flujos empresariales cloud.',
+          stratisPoint2: 'Establezco evaluación de modelos y prácticas de calidad para mejorar su robustez.',
+          stratisPoint3: 'Lidero entregas de IA seguras y escalables alineadas con la operación del negocio.',
           wizelineRole: 'Performance Lead FQA L3',
           wizelineMeta: 'Jul 2025 — Abr 2026',
-          wizelineDesc: 'Lideré pruebas de rendimiento e iniciativas de calidad para productos digitales de Grupo Salinas.',
-          wizelinePoint1: 'Lideré trabajo de rendimiento y calidad para servicios digitales de alta demanda.',
-          wizelinePoint2: 'Apoyé la planeación de pruebas y preparación de entregas.',
+          wizelineTag1: 'Banca digital',
+          wizelineTag2: 'Rendimiento y E2E',
+          wizelineDesc: 'Lideré la estrategia de calidad y rendimiento para las plataformas transaccionales de Banco Azteca, Baz y Shopinbaz.',
+          wizelinePoint1: 'Dirigí pruebas de carga, estrés y estabilidad para servicios financieros de alto volumen.',
+          wizelinePoint2: 'Lideré validaciones E2E de nómina y seguros e integré regresión al ciclo de entrega.',
           whteRole: 'Líder Técnico de Aseguramiento de Calidad',
           whteMeta: 'Dic 2023 — Jul 2025',
-          whteDesc: 'Lideré iniciativas de calidad de software y pruebas para proyectos empresariales.',
-          whtePoint1: 'Definí y coordiné actividades de calidad entre equipos de entrega.',
-          whtePoint2: 'Fortalecí la automatización de pruebas y validación de entregas.',
+          whteTag1: 'SOX · GDPR · ISO',
+          whteTag2: 'Tosca · Selenium · JMeter',
+          whteDesc: 'Lideré calidad e integridad de datos en programas financieros y tecnológicos con controles regulatorios.',
+          whtePoint1: 'Alineé prácticas de QA con requisitos SOX, GDPR e ISO.',
+          whtePoint2: 'Dirigí automatización y pruebas de rendimiento entre QA, desarrollo y negocio.',
           ventusRole: 'Ingeniero Senior de Pruebas de Software',
           ventusMeta: 'Ene 2024 — Jun 2024',
-          ventusDesc: 'Realicé pruebas de software para apoyar la calidad del producto y la preparación de entregas.',
-          ventusPoint1: 'Ejecuté y documenté pruebas de software.',
-          ventusPoint2: 'Reporté hallazgos para apoyar la resolución de problemas.',
+          ventusTag1: 'SQL Server',
+          ventusTag2: 'CI/CD · Pruebas empresariales',
+          concurrent: 'Rol concurrente',
+          ventusDesc: 'Apoyé la preparación de entregas empresariales mediante validación funcional, de datos y de pipelines.',
+          ventusPoint1: 'Usé consultas y procedimientos almacenados en SQL Server para validar datos transaccionales.',
+          ventusPoint2: 'Incorporé verificaciones automatizadas en pipelines de integración y entrega continua.',
           precisionRole: 'Líder Técnico de Pruebas',
           precisionMeta: 'Dic 2020 — Nov 2023',
-          precisionDesc: 'Dirigí pruebas para transformación digital, plataformas móviles, sistemas distribuidos y migración cloud.',
-          precisionPoint1: 'Lideré la validación de plataformas web y móviles.',
-          precisionPoint2: 'Apoyé continuidad de migración AWS y preparación de servicios.',
-          precisionPoint3: 'Gestioné gobernanza de pruebas y decisiones de entrega.',
+          precisionTag1: 'Migración AWS',
+          precisionTag2: 'iOS · Android · Microservicios',
+          precisionDesc: 'Lideré la estrategia de calidad para una migración AWS de gran escala y entregas móviles nativas.',
+          precisionPoint1: 'Acompañé la migración de más de 330 microservicios protegiendo la continuidad operativa.',
+          precisionPoint2: 'Definí estándares de prueba multiplataforma para aplicaciones iOS y Android.',
+          precisionPoint3: 'Usé tableros de calidad y controles de riesgo para apoyar decisiones de entrega.',
           xideralRole: 'Especialista en Automatización y Rendimiento',
           xideralMeta: 'Jul 2023 — Feb 2024',
-          xideralDesc: 'Apliqué automatización de pruebas e ingeniería de rendimiento a la entrega de software.',
-          xideralPoint1: 'Desarrollé y ejecuté pruebas automatizadas.',
-          xideralPoint2: 'Apoyé validación de rendimiento y reportes de calidad.',
+          xideralTag1: 'Rendimiento bancario',
+          xideralTag2: 'Automatización · APIs · SQL',
+          xideralDesc: 'Mejoré la validación de servicios financieros concurrentes y flujos críticos de negocio.',
+          xideralPoint1: 'Diseñé pruebas de carga, estrés y capacidad para picos de transacciones bancarias.',
+          xideralPoint2: 'Automaticé flujos de nómina y seguros y rastreé cuellos de botella en APIs, logs y bases de datos.',
           paxiaRole: 'Líder Técnico de QA / Ingeniero de Automatización / Desarrollador .NET',
           paxiaMeta: 'Nov 2008 — Nov 2020',
-          paxiaDesc: 'Desarrollé experiencia en liderazgo técnico de QA, ingeniería de automatización y desarrollo .NET.',
-          paxiaPoint1: 'Lideré actividades de calidad y pruebas de software.',
-          paxiaPoint2: 'Desarrollé soluciones de automatización y .NET.'
+          paxiaTag1: 'Selenium · C# · Power BI',
+          paxiaTag2: 'ASP.NET MVC · SQL Server',
+          paxiaDesc: 'Combiné liderazgo de QA, automatización y desarrollo .NET durante una trayectoria de 12 años.',
+          paxiaPoint1: 'Construí automatización con Selenium y C#, bots de extracción de datos y tableros ejecutivos en Power BI.',
+          paxiaPoint2: 'Entregué aplicaciones web internas y soluciones SQL Server para distintas áreas del negocio.'
         },
-        capabilities: {
-          title: 'Experiencia Técnica',
-          aiTitle: 'Inteligencia Artificial',
-          aiItem1: 'RAG y LLMs',
-          aiItem2: 'Agentes de IA e Ingeniería de Prompts',
-          aiItem3: 'Calidad de IA y Evaluación de Modelos',
-          cloudTitle: 'Cloud y Plataformas',
-          cloudItem1: 'Google Cloud Platform y AWS',
-          cloudItem2: 'Sistemas Distribuidos y Microservicios',
-          cloudItem3: 'Arquitectura Cloud Empresarial',
-          automationTitle: 'Automatización',
-          automationItem1: 'Frameworks de automatización de pruebas',
-          automationItem2: 'Flujos de trabajo empresariales',
-          automationItem3: 'Optimización de procesos',
-          testingTitle: 'QA y Rendimiento',
-          testingItem1: 'Liderazgo de QA y estrategia de pruebas',
-          testingItem2: 'Ingeniería de rendimiento',
-          testingItem3: 'Calidad de entregas y validación',
-          developmentTitle: 'Desarrollo y Datos',
-          developmentItem1: 'Desarrollo .NET',
-          developmentItem2: 'Ingeniería de automatización',
-          developmentItem3: 'Sistemas cloud y de datos',
-          leadershipTitle: 'Liderazgo de Ingeniería',
-          leadershipItem1: 'Liderazgo de Equipos y Gestión de Entrega',
-          leadershipItem2: 'Diseño de Arquitectura',
-          leadershipItem3: 'Estrategia Técnica'
+        pillars: {
+          title: 'Experiencia en IA',
+          intro: 'Cuatro pilares prácticos que conectan entrega de IA empresarial, automatización, nube y calidad.',
+          agenticTitle: 'Sistemas Agénticos y RAG',
+          agenticPoint1: 'Diseño de recuperación de conocimiento y orquestación LLM para entornos empresariales.',
+          agenticPoint2: 'Desarrollo de agentes autónomos con herramientas y contexto gobernados.',
+          automationTitle: 'Copilot y Automatización Empresarial',
+          automationPoint1: 'Conexión de capacidades Copilot con procesos de negocio existentes.',
+          automationPoint2: 'Automatización de flujos repetibles con gobernanza y resultados medibles.',
+          cloudTitle: 'Cloud y MLOps',
+          cloudPoint1: 'Despliegue y operación de servicios de IA en distintos entornos cloud.',
+          cloudPoint2: 'Integración de modelos con CI/CD, observabilidad y escalabilidad.',
+          qualityTitle: 'Calidad de IA, Evaluación y Rendimiento',
+          qualityPoint1: 'Evaluación de calidad, robustez de modelos y controles de IA responsable.',
+          qualityPoint2: 'Validación de confiabilidad y tiempos de respuesta bajo carga de producción.'
         },
-        ai: {
-          title: 'Arquitectura Empresarial de IA',
-          intro: 'Diseño sistemas empresariales de IA que conectan conocimiento, modelos, agentes y procesos de negocio mediante una arquitectura confiable, con evaluación de modelos y mitigación de sesgos.',
-          rag: 'Arquitecturas RAG',
-          orchestration: 'Orquestación LLM',
-          agents: 'Agentes Autónomos',
-          copilot: 'Soluciones con Copilot Studio',
-          documents: 'Procesamiento Inteligente de Documentos',
-          quality: 'Calidad y Robustez de IA',
-          automation: 'Automatización Empresarial',
-          cloud: 'Plataformas Cloud de IA',
-          retrieval: 'Sistemas de Recuperación de Conocimiento'
+        certifications: {
+          title: 'Certificaciones y Educación',
+          credential1: 'MLOps para IA Generativa y Evaluación de Agentes',
+          credential2: 'Agentes Empresariales y Fundamentos de Agentes',
+          credential3: 'Model Armor e IA Responsable',
+          credential4: 'Model Context Protocol y Claude Code',
+          download: 'Descargar CV actualizado (PDF)',
+          linkedin: 'Ver certificaciones en LinkedIn'
         },
-        aiPlatforms: {
-          title: 'Plataformas de IA e Innovación',
-          intro: 'Plataformas empresariales que conectan modelos de IA, datos, infraestructura cloud y flujos de trabajo inteligentes.',
-          card1Title: 'Ingeniería de IA y Sistemas Agénticos',
-          card1Item1: 'Diseño de Arquitectura Empresarial',
-          card1Item2: 'Agentes Autónomos y Soluciones Multiagente',
-          card1Item3: 'IA Responsable y Gobernanza',
-          card2Title: 'Ecosistema Copilot y Automatización Empresarial',
-          card2Item1: 'Microsoft Copilot Studio',
-          card2Item2: 'Microsoft AI Stack y Power Platform',
-          card2Item3: 'Orquestación del Conocimiento',
-          card3Title: 'IA Generativa y Fundamentos de Datos',
-          card3Item1: 'Arquitecturas RAG',
-          card3Item2: 'Ingeniería de Prompts y Gestión de Contexto',
-          card3Item3: 'Bases de Datos Vectoriales y Búsqueda Semántica',
-          card4Title: 'IA Cloud y Operaciones',
-          card4Item1: 'Google Cloud Platform (GCP)',
-          card4Item2: 'Vertex AI y Despliegue de Modelos',
-          card4Item3: 'Pipelines de IA y MLOps'
+        footer: {
+          thanks: 'Gracias por visitar mi portafolio.',
+          copyright: '© 2026 Dithier Macías. Todos los derechos reservados.',
+          credit: 'Portafolio de',
+          name: 'Dithier Macías'
         },
-        certifications: { title: 'Certificaciones y Educación', detailsTitle: 'Detalles completos del CV', details: 'El PDF actualizado incluye la lista completa de certificaciones, educación e idiomas.', download: 'Descargar CV actualizado (PDF)', linkedin: 'Ver certificaciones en LinkedIn' },
-        footer: { copyright: '© 2026 Dithier Macías. Todos los derechos reservados.' },
-        timeline: {
-          title: 'Trayectoria Profesional',
-          role1: 'Arquitecto de Inteligencia Artificial · Stratis LATAM',
-          desc1: 'Lidero trabajo técnico en arquitectura e ingeniería de IA empresarial.',
-          role2: 'Performance Lead FQA L3 · Wizeline',
-          desc2: 'Lideré pruebas de rendimiento e iniciativas de calidad para productos digitales de Grupo Salinas.',
-          role3: 'Líder Técnico de Aseguramiento de Calidad · WHTE Labs',
-          desc3: 'Lideré iniciativas de calidad de software y pruebas para proyectos empresariales.',
-          role4: 'Líder Técnico de Pruebas · Precision',
-          desc4: 'Dirigí pruebas en plataformas móviles, sistemas distribuidos y migración cloud.',
-          role5: 'Líder Técnico de QA · Paxia',
-          desc5: 'Desarrollé experiencia en aseguramiento de calidad, automatización y desarrollo .NET.'
+        contact: {
+          title: 'Contacto',
+          locationLabel: 'Ubicación',
+          locationValue: 'México',
+          emailLabel: 'Correo',
+          phoneLabel: 'Teléfono',
+          namePlaceholder: 'Tu nombre',
+          emailPlaceholder: 'Tu correo',
+          subjectPlaceholder: 'Asunto',
+          messagePlaceholder: 'Mensaje',
+          loading: 'Enviando tu mensaje...',
+          errorMessage: 'No se pudo enviar el mensaje. Inténtalo de nuevo más tarde.',
+          sentMessage: 'Tu mensaje ha sido enviado. ¡Gracias!',
+          submit: 'Enviar mensaje'
         }
       });
 
@@ -991,6 +879,13 @@
           const value = resolveValue(dictionary, node.dataset.i18nPlaceholder);
           if (value !== undefined) {
             node.setAttribute('placeholder', value);
+          }
+        });
+
+        document.querySelectorAll('[data-i18n-aria-label]').forEach((node) => {
+          const value = resolveValue(dictionary, node.dataset.i18nAriaLabel);
+          if (value !== undefined) {
+            node.setAttribute('aria-label', value);
           }
         });
 

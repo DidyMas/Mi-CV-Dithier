@@ -64,9 +64,10 @@
    * Scrolls to an element with header offset
    */
   const scrollto = (el) => {
-    let elementPos = select(el).offsetTop
+    const header = select('#header')
+    let elementPos = select(el).offsetTop - (header ? header.offsetHeight : 0)
     window.scrollTo({
-      top: elementPos,
+      top: Math.max(0, elementPos),
       behavior: 'smooth'
     })
   }
@@ -91,9 +92,10 @@
    * Mobile nav toggle
    */
   on('click', '.mobile-nav-toggle', function(e) {
-    select('body').classList.toggle('mobile-nav-active')
+    const isOpen = select('body').classList.toggle('mobile-nav-active')
     this.classList.toggle('bi-list')
     this.classList.toggle('bi-x')
+    this.setAttribute('aria-expanded', String(isOpen))
   })
 
   /**
@@ -109,6 +111,7 @@
         let navbarToggle = select('.mobile-nav-toggle')
         navbarToggle.classList.toggle('bi-list')
         navbarToggle.classList.toggle('bi-x')
+        navbarToggle.setAttribute('aria-expanded', 'false')
       }
       scrollto(this.hash)
     }
