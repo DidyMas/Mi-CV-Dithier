@@ -262,6 +262,10 @@ select {
     border-right: 1px solid var(--border-subtle);
     left: -280px;
   }
+
+  #header .lang-switch {
+    margin-left: 3.75rem;
+  }
 }
 
 @media (min-width: 992px) {
